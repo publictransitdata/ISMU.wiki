@@ -1,5 +1,3 @@
-routes.ndjson Format
-
 This WIKI page describes the routes file format used by ISMU.
 
 ## Route record
