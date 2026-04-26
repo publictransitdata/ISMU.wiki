@@ -1,3 +1,3 @@
 Home
 Config files
-Config files: routes.ndjson format
+Config files: routes ndjson format
